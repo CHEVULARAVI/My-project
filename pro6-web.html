@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Enfiled Bikes</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color:rgb(245, 251, 249);
+            color:rgba(32, 26, 26, 0.973);
+        }
+        header{
+            background-color: rgba(149, 144, 144, 0.916);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            background-image: url(gt.jpg);
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        header h1 {
+            font-size: 3rem;
+            background-color: rgba(0, 0, 0, 0);
+            padding :20px;
+            border-radius: 10px;
+        }
+        nav{
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px;
+        }
+        nav a{
+            color: black;
+            text-decoration: solid;
+            font-weight: bold;
+            transition: color 0.5s;
+        }
+        nav a:hover{
+            color: rgb(149, 241, 241);
+        }
+        section{
+            padding: 60px;
+        }
+        .specs{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            background-color:bisque;
+        }
+        .specs-1{
+            background-color: rgb(251, 249, 247);
+            border-radius: 10px;
+            box-shadow: 0 6px 8px rgba(0,0,0,0.6);
+            margin: 15px;
+            padding: 20px;
+            width: 200px;
+        }
+        .gallery{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .gallery img{
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="a">Home</a>
+        <a href="#bike">Bikes</a>
+        <a href="#specs">Specifications</a>
+        <a href="#about">About</a>
+        <a href="#video">Video</a>
+        <a href="#contact">Contact us</a>
+    </nav>
+    <header>
+        <h1>Welcome To Royal Enfield bike Showroom</h1>
+    </header>
+    <section id="specs" class="specs">
+        <div class="specs-1">
+            <h3>Gt 650</h3>
+            <p>Engine : 650</p>
+            <p>Horse power : 47Hp</p>
+            <p>Top Speed : 180</p>
+        </div>
+        <div class="specs-1">
+            <h3>Classsic 360</h3>
+            <p>Engine : 360</p>
+            <p>Horse power : 47Hp</p>
+            <p>Top Speed : 150</p>
+        </div>
+        <div class="specs-1">
+            <h3>Hunter</h3>
+            <p>Engine : 350</p>
+            <p>Horse power : 30Hp</p>
+            <p>Top Speed : 120</p>
+        </div>
+        <div class="specs-1">
+            <h3>Electra</h3>
+            <p>Engine : 350</p>
+            <p>Horse power : 30Hp</p>
+            <p>Top Speed : 130</p>
+        </div>
+    </section>
+    <section id="Bikes" class="Gallery">
+        <img src="gt.jpg" alt=" bike1">
+        <img src="classic.jpg" alt="bike2">
+        <img src="hunter.webp" alt="bike3">
+    </section>
+</body>
+</html>
